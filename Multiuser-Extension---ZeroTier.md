@@ -28,18 +28,35 @@ d. Scroll down to <kbd>Members</kbd>. This is your network ID. You will use this
 d. Go to <kbd>Members</kbd> → <kbd>Preview a beta Members interface</kbd>
 
 ## 4. Join the network
-### Linux
-idunno probably the same as macos
-
-### macOS
+### macOS & Linux
 In Terminal:
-```zsh
-sudo zerotier-cli join af415e486f723c73
+```bash
+sudo zerotier-cli join NETWORK_ID
 ```
 
-### Windows
-Open ZeroTier One from the Taskbar. Select <kbd>Join Network...</kbd>.
-![zerotier_open_from_taskbar](https://user-images.githubusercontent.com/22162410/77140297-685e2500-6a36-11ea-94d9-ed8d0f37a63a.png)
+Example:
+```bash
+alanchu@Alans-mBP ~ % sudo zerotier-cli join af415e486f723c73
+200 join OK
+```
+The `200` indicates HTTP Status Code OK.
 
-Type in the network ID from the previous step.
-![Screen Shot 2020-03-19 at 10 57 52 PM](https://user-images.githubusercontent.com/22162410/77140503-14077500-6a37-11ea-8290-5563e8ac38c7.png)
+### Windows
+| | |
+| ------------- |-------------|
+| 1. Open ZeroTier One from the Taskbar. Select <kbd>Join Network...</kbd>. | ![zerotier_open_from_taskbar](https://user-images.githubusercontent.com/22162410/77187948-7e99ce80-6a92-11ea-92f8-e6a990aa3f3f.png)|
+| 2. Type in the network ID from the previous step. | ![Screen Shot 2020-03-19 at 10 57 52 PM](https://user-images.githubusercontent.com/22162410/77188108-bb65c580-6a92-11ea-95cd-306a3aab9926.png)|
+| 3. The network now appears in the menu, make sure it is selected. | ![Screen Shot 2020-03-19 at 10 58 04 PM](https://user-images.githubusercontent.com/22162410/77189142-57dc9780-6a94-11ea-85c9-3c746cbee3c2.png)|
+| 4. Select <kbd>Show Networks...</kbd>. You will notice that you have added the network, but the status says `ACCESS_DENIED`. | ![Screen Shot 2020-03-19 at 10 58 07 PM](https://user-images.githubusercontent.com/22162410/77189589-0aacf580-6a95-11ea-940d-c006aa5bf766.png) |
+
+## 5. Approving connections
+For security, you will have to manually approve each new connection to your network. You may turn this off and automatically accept all new connections, but that is not recommended.
+
+| | |
+| ------------- |-------------|
+| You will notice that when you connect a device, that device shows up as RED in the control panel. | ![Screen Shot 2020-03-19 at 10 49 00 PM](https://user-images.githubusercontent.com/22162410/77190157-fd443b00-6a95-11ea-8a3c-5245769fe1d2.png)|
+| To approve the connection, check the checkmark on the top-left corner of the device card. After a couple of seconds, the connection will establish and the card will turn GREEN. | ![Screen Shot 2020-03-19 at 10 49 13 PM](https://user-images.githubusercontent.com/22162410/77190192-0cc38400-6a96-11ea-8496-d6043723f429.png) |
+
+
+
+
