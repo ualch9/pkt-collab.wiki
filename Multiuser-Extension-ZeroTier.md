@@ -3,7 +3,10 @@ This document outlines my preferred method of multiuser connections over WAN, us
 
 TL;DR: Simulate a LAN environment using ZeroTier as a P2P VPN then connect Packet Tracer clients using the Multiuser topology device.
 
-# The goods
+# Contents
+[Setting up ZeroTier](#setting-up-zerotier)
+
+# Setting up ZeroTier
 ## 1. Download the ZeroTier client
 https://www.zerotier.com/download/
 
@@ -54,9 +57,18 @@ For security, you will have to manually approve each new connection to your netw
 
 | | |
 | ------------- |-------------|
-| You will notice that when you connect a device, that device shows up as RED in the control panel. | ![Screen Shot 2020-03-19 at 10 49 00 PM](https://user-images.githubusercontent.com/22162410/77190157-fd443b00-6a95-11ea-8a3c-5245769fe1d2.png)|
+| When you connect a device, that device shows up as RED in the control panel. | ![Screen Shot 2020-03-19 at 10 49 00 PM](https://user-images.githubusercontent.com/22162410/77190157-fd443b00-6a95-11ea-8a3c-5245769fe1d2.png)|
 | To approve the connection, check the checkmark on the top-left corner of the device card. After a couple of seconds, the connection will establish and the card will turn GREEN. | ![Screen Shot 2020-03-19 at 10 49 13 PM](https://user-images.githubusercontent.com/22162410/77190192-0cc38400-6a96-11ea-8496-d6043723f429.png) |
 
+When you have added two connections successfully, this is how the control panel should look like.
+![Screen Shot 2020-03-19 at 10 58 35 PM](https://user-images.githubusercontent.com/22162410/77190726-0550aa80-6a97-11ea-8d1d-f9db5a958842.png)
 
+## 6. Testing your connection (ping!)
 
+| | |
+| ------------- | ------------- |
+| You will notice that ZeroTier acts as a NIC in your computer. | ![control_panel_nic](https://user-images.githubusercontent.com/22162410/77191161-c2430700-6a97-11ea-92d7-d80d47b78317.png) |
+| So, if you `ipconfig`, you can find the IPv4 address associated with your computer on the ZeroTier network |  ![ipconfig](https://user-images.githubusercontent.com/22162410/77191148-bf481680-6a97-11ea-8a66-21edbd57fd2b.png) |
+| Grab your partner's IP address and try to ping it. | ![ping](https://user-images.githubusercontent.com/22162410/77191143-be16e980-6a97-11ea-8c26-70a7cf15e319.png) | 
 
+# Setting up Packet Tracer
