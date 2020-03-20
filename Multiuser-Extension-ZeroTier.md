@@ -61,8 +61,11 @@ For security, you will have to manually approve each new connection to your netw
 | When you connect a device, that device shows up as RED in the control panel. | ![Screen Shot 2020-03-19 at 10 49 00 PM](https://user-images.githubusercontent.com/22162410/77190157-fd443b00-6a95-11ea-8a3c-5245769fe1d2.png)|
 | To approve the connection, check the checkmark on the top-left corner of the device card. After a couple of seconds, the connection will establish and the card will turn GREEN. | ![Screen Shot 2020-03-19 at 10 49 13 PM](https://user-images.githubusercontent.com/22162410/77190192-0cc38400-6a96-11ea-8496-d6043723f429.png) |
 
-When you have added two connections successfully, this is how the control panel should look like.
-![Screen Shot 2020-03-19 at 10 58 35 PM](https://user-images.githubusercontent.com/22162410/77190726-0550aa80-6a97-11ea-8d1d-f9db5a958842.png)
+| When you have added two connections successfully, this is how the control panel should look like. |
+| :-- |
+| ![Screen Shot 2020-03-20 at 12 10 36 PM](https://user-images.githubusercontent.com/22162410/77198415-29ff4f00-6aa4-11ea-8517-7d08f4859819.png) |
+
+
 
 ## 6. Testing your connection (ping!)
 
@@ -73,3 +76,4 @@ When you have added two connections successfully, this is how the control panel 
 | Grab your partner's IP address and try to ping it. | ![ping](https://user-images.githubusercontent.com/22162410/77191143-be16e980-6a97-11ea-8c26-70a7cf15e319.png) | 
 
 # Setting up Packet Tracer
+you dont
