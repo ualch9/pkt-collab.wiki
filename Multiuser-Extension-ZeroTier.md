@@ -72,4 +72,4 @@ When you have added two connections successfully, this is how the control panel 
 | So, if you `ipconfig`, you can find the IPv4 address associated with your computer on the ZeroTier network |  ![ipconfig](https://user-images.githubusercontent.com/22162410/77191148-bf481680-6a97-11ea-8a66-21edbd57fd2b.png) |
 | Grab your partner's IP address and try to ping it. | ![ping](https://user-images.githubusercontent.com/22162410/77191143-be16e980-6a97-11ea-8c26-70a7cf15e319.png) | 
 
-# Setting up Packet Tracer
+# Setting up Packet Tracer 🥺
