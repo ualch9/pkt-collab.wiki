@@ -4,7 +4,8 @@ This document outlines my preferred method of multiuser connections over WAN, us
 TL;DR: Simulate a LAN environment using ZeroTier as a P2P VPN then connect Packet Tracer clients using the Multiuser topology device.
 
 # Contents
-[Setting up ZeroTier](#setting-up-zerotier)
+ - [Setting up ZeroTier](#setting-up-zerotier)
+ - [Setting up Packet Tracer](#setting-up-packet-tracer)
 
 # Setting up ZeroTier
 ## 1. Download the ZeroTier client
