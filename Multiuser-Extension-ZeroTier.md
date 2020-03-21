@@ -72,9 +72,13 @@ To start, go to <kbd>Members</kbd> → <kbd>Preview a beta Members interface</kb
 
 | | |
 | ------------- | ------------- |
-| You will notice that ZeroTier acts as a NIC in your computer. | ![control_panel_nic](https://user-images.githubusercontent.com/22162410/77191161-c2430700-6a97-11ea-92d7-d80d47b78317.png) |
-| So, if you `ipconfig`, you can find the IPv4 address associated with your computer on the ZeroTier network |  ![ipconfig](https://user-images.githubusercontent.com/22162410/77191148-bf481680-6a97-11ea-8a66-21edbd57fd2b.png) |
-| Grab your partner's IP address and try to ping it. | ![ping](https://user-images.githubusercontent.com/22162410/77191143-be16e980-6a97-11ea-8c26-70a7cf15e319.png) | 
+| You will notice that ZeroTier acts as a NIC in your computer. | ![][control-panel-nic-screenshot] |
+| So, if you `ipconfig`, you can find the IPv4 address associated with your computer on the ZeroTier network |  ![][ipconfig-screenshot] |
+| Grab your partner's IP address and try to ping it. | ![][ping-screenshot] | 
+
+[control-panel-nic-screenshot]: https://user-images.githubusercontent.com/22162410/77191161-c2430700-6a97-11ea-92d7-d80d47b78317.png
+[ipconfig-screenshot]: https://user-images.githubusercontent.com/22162410/77191148-bf481680-6a97-11ea-8a66-21edbd57fd2b.png
+[ping-screenshot]: https://user-images.githubusercontent.com/22162410/77191143-be16e980-6a97-11ea-8c26-70a7cf15e319.png
 
 # Setting up Packet Tracer
 | | |
