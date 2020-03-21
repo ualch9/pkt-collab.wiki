@@ -1,7 +1,7 @@
 There are multiple ways of establishing a multiuser connections in Packet Tracer. 
 This document outlines my preferred method of multiuser connections over WAN, using ZeroTier to establish a Peer to Peer VPN (P2PVPN).
 
-TL;DR: Simulate a LAN environment using ZeroTier as a P2P VPN then connect Packet Tracer clients using the Multiuser topology device.
+TLDR: Simulate a LAN environment using ZeroTier as a P2P VPN then connect Packet Tracer clients using the Multiuser topology device.
 
 # Contents
  - [Setting up ZeroTier](#setting-up-zerotier)
@@ -29,8 +29,6 @@ c. Go to <kbd>Advanced</kbd> → <kbd>IPv4 Auto-Assign</kbd>. Choose a network t
 d. Scroll down to <kbd>Members</kbd>. This is your network ID. You will use this to connect your computer to the ZeroTier network.
 ![Screen Shot 2020-03-19 at 10 48 09 PM](https://user-images.githubusercontent.com/22162410/77140668-8710eb80-6a37-11ea-9f9a-65a36e13fd3b.png)
 
-d. Go to <kbd>Members</kbd> → <kbd>Preview a beta Members interface</kbd>
-
 ## 4. Join the network
 ### macOS & Linux
 In Terminal:
@@ -56,6 +54,7 @@ The `200` indicates HTTP Status Code OK.
 ## 5. Approving connections
 For security, you will have to manually approve each new connection to your network. You may turn this off and automatically accept all new connections, but that is not recommended.
 
+To start, go to <kbd>Members</kbd> → <kbd>Preview a beta Members interface</kbd>
 | | |
 | ------------- |-------------|
 | When you connect a device, that device shows up as RED in the control panel. | ![Screen Shot 2020-03-19 at 10 49 00 PM](https://user-images.githubusercontent.com/22162410/77190157-fd443b00-6a95-11ea-8a3c-5245769fe1d2.png)|
