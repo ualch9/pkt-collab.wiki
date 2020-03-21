@@ -1,6 +1,8 @@
 There are multiple ways of establishing a multiuser connections in Packet Tracer. 
 This document outlines my preferred method of multiuser connections over WAN, using ZeroTier to establish a Peer to Peer VPN (P2PVPN).
 
+If you've ever set up Hamachi to play games with your friends, like a Minecraft server running on your computer, ZeroTier works similarly.
+
 TLDR: Simulate a LAN environment using ZeroTier as a P2P VPN then connect Packet Tracer clients using the Multiuser topology device.
 
 # Contents
