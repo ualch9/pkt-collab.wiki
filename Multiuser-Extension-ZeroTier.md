@@ -14,9 +14,9 @@ TLDR: Simulate a LAN environment using ZeroTier as a P2P VPN then connect Packet
 https://www.zerotier.com/download/
 
 ## 2. Create a ZeroTier Central account (optional, read below)
-You only need 1 ZeroTier Central account per network. 
+You only need one ZeroTier Central account per network.
 - If you are **creating** a network, you will need an account. Visit https://my.zerotier.com/login.
-- If you are **joining** a network, you do not need an account.
+- If you are **joining** a network, you do not need an account. Skip to [step 4](#4-join-the-network).
 
 ## 3. Create a network in ZeroTier Central (skip if you are joining a network)
 a. Upon logging in, go to <kbd>Networks</kbd> → <kbd>Create a Network</kbd>.
@@ -77,4 +77,10 @@ To start, go to <kbd>Members</kbd> → <kbd>Preview a beta Members interface</kb
 | Grab your partner's IP address and try to ping it. | ![ping](https://user-images.githubusercontent.com/22162410/77191143-be16e980-6a97-11ea-8c26-70a7cf15e319.png) | 
 
 # Setting up Packet Tracer
-you dont
+| | |
+| --- | --- |
+| \*asking nervously\* can i have 6 large cokes and a bbq sauce | ![](https://user-images.githubusercontent.com/22162410/77216279-73689200-6ad6-11ea-84f8-fcfbbf849efd.png) |
+| we only have pepsi, is that fine | ![](https://user-images.githubusercontent.com/22162410/77216281-75325580-6ad6-11ea-9711-9dba7d0816a2.png) |
+| \*looks down in dissapointment, ears drooping\* i guess thats fine | ![](https://user-images.githubusercontent.com/22162410/77216282-75325580-6ad6-11ea-98ae-6025ae4fddd2.png) |
+| ok. \*hands you 6 large cokes and a pepsi\* | ![](https://user-images.githubusercontent.com/22162410/77216341-d8bc8300-6ad6-11ea-913e-6ebe252c871d.png) |
+| | ![](https://user-images.githubusercontent.com/22162410/77216362-f8ec4200-6ad6-11ea-9288-0b65601fddad.png) |
