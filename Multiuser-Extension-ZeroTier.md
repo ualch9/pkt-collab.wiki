@@ -1,7 +1,6 @@
-There are multiple ways of establishing a multiuser connections in Packet Tracer. 
-This document outlines my preferred method of multiuser connections over WAN, using ZeroTier to establish a Peer to Peer VPN (P2PVPN).
+This document explains setting up multiuser connections using ZeroTier to establish a Peer-to-Peer VPN. This method will not work on your district computer.
 
-If you've ever set up Hamachi to play games with your friends, like a Minecraft server running on your computer, ZeroTier works similarly. ZeroTier is an open-source peer-to-peer VPN, as opposed to Hamachi's hosted VPN.
+If you've ever set up Hamachi to play games with your friends, like a Minecraft server running on your computer, ZeroTier works similarly. ZeroTier is an open-source peer-to-peer VPN, as opposed to Hamachi's proprietary hosted VPN.
 
 TLDR: Use ZeroTier as a VPN then connect Packet Tracer clients using the Multiuser topology device. Related CCNA Lab: `10.4.1.2 Packet Tracer Multiuser`.
 
@@ -83,8 +82,8 @@ To start, go to <kbd>Members</kbd> → <kbd>Preview a beta Members interface</kb
 # Setting up Packet Tracer
 | | |
 | --- | --- |
-| \*asking nervously\* can i have 6 large cokes and a bbq sauce | ![](https://user-images.githubusercontent.com/22162410/77216279-73689200-6ad6-11ea-84f8-fcfbbf849efd.png) |
-| we only have pepsi, is that fine | ![](https://user-images.githubusercontent.com/22162410/77216281-75325580-6ad6-11ea-9711-9dba7d0816a2.png) |
-| \*looks down in dissapointment, ears drooping\* i guess thats fine | ![](https://user-images.githubusercontent.com/22162410/77216282-75325580-6ad6-11ea-98ae-6025ae4fddd2.png) |
-| ok. \*hands you 6 large cokes and a pepsi\* | ![](https://user-images.githubusercontent.com/22162410/77216341-d8bc8300-6ad6-11ea-913e-6ebe252c871d.png) |
-| | ![](https://user-images.githubusercontent.com/22162410/77216362-f8ec4200-6ad6-11ea-9288-0b65601fddad.png) |
+| Go to <kbd>Extensions</kbd> -> <kbd>Multiuser</kbd> -> <kbd>Listen</kbd>. Here you can see that our ZeroTier IP is in this list. | ![](https://user-images.githubusercontent.com/22162410/77216279-73689200-6ad6-11ea-84f8-fcfbbf849efd.png) |
+| On your partner's computer, click the Multiuser Connection icon (represented as a cloud with three lines). Then click the Remote Network icon and add a Remote Network to the topology. Click on the Multiuser Connection icon you just added. Change the Connection Type to `Outgoing` and enter the IP address of your computer.  | ![](https://user-images.githubusercontent.com/22162410/77216281-75325580-6ad6-11ea-9711-9dba7d0816a2.png) |
+| On your computer, you will get an alert that your partner is trying to connect. Accept the connection. | ![](https://user-images.githubusercontent.com/22162410/77216282-75325580-6ad6-11ea-98ae-6025ae4fddd2.png) |
+| You have successfully created a link between your computer and your partner's computer. | ![](https://user-images.githubusercontent.com/22162410/77216341-d8bc8300-6ad6-11ea-913e-6ebe252c871d.png) |
+| You can now attach devices to the link and your topology and your partner's topology will act as if it is one topology. | ![](https://user-images.githubusercontent.com/22162410/77216362-f8ec4200-6ad6-11ea-9288-0b65601fddad.png) |
